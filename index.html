@@ -1199,7 +1199,7 @@ function fnv1a(str) {
 }
 
 /* ---------------- constants ---------------- */
-const DOSES = [2.5, 5, 7.5, 10, 12.5, 15];
+const DOSES = [2.5, 5, 6.25, 7.5, 10, 12.5, 15];   /* 6.25: interim step between 5 and 7.5 mg */
 const SITES = ['Abdomen Left', 'Abdomen Right', 'Left Thigh', 'Right Thigh', 'Left Upper Arm', 'Right Upper Arm'];
 const SYMPTOM_PRESETS = ['Nausea', 'Vomiting', 'Fatigue', 'Constipation', 'Diarrhea', 'Reflux', 'Headache', 'Dizziness', 'Chills', 'Fast heartbeat', 'Appetite suppression', 'Food aversion'];
 const GI_PRESETS = ['Nausea', 'Vomiting', 'Constipation', 'Diarrhea', 'Reflux', 'Bloating'];
@@ -1225,7 +1225,7 @@ const MEAS_GROUPS = [
 ];
 const MEAS_FIELDS = MEAS_GROUPS.reduce((a, g) => a.concat(g[1]), []);
 const CURRENCIES = ['₺', '$', '€', '£'];
-const APP_VERSION = '2.2.1';
+const APP_VERSION = '2.2.2';
 const SCHEMA = 7;
 const KEY_PREFIX = 'tempo_';
 const LS_KEY = KEY_PREFIX + 'data';
